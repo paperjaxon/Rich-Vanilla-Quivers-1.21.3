@@ -1,0 +1,40 @@
+{
+	"schemaVersion": 1,
+	"id": "rvquivers",
+	"version": "${version}",
+	"name": "Rich Vanilla Quivers",
+	"description": "Simple Vanilla-Friendly quivers to make arrow storage easier",
+	"authors": [
+		"PaperJaxon"
+	],
+	"contact": {
+		"homepage": "",
+		"sources": ""
+	},
+	"license": "MIT",
+	"icon": "assets/rvquivers/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"net.paperjaxon.rvquivers.RichVanillaQuivers"
+		],
+		"fabric-datagen": [
+			"net.paperjaxon.rvquivers.RichVanillaQuiversDataGenerator"
+		],
+		"client": [
+			"net.paperjaxon.rvquivers.RichVanillaQuiversClient"
+		]
+	},
+	"mixins": [
+		"rvquivers.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.17.2",
+		"minecraft": "~1.21.3",
+		"java": ">=21",
+		"fabric-api": "*"
+	},
+	"suggests": {
+		"another-mod": "*"
+	}
+}
